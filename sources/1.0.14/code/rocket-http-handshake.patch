@@ -1,0 +1,13 @@
+--- a/src/tls/listener.rs
++++ b/src/tls/listener.rs
+@@ -191,6 +191,10 @@
+         loop {
+             match self.state {
+                 TlsState::Handshaking(ref mut accept) => {
++                    // A failed handshake is terminal. Do not poll it again.
++                    if accept.get_ref().is_none() {
++                        return Poll::Ready(Err(io::ErrorKind::NotConnected.into()));
++                    }
+                     match futures::ready!(Pin::new(accept).poll(cx)) {
+                         Ok(stream) => {
+                             if let Some(cert_chain) = stream.get_ref().1.peer_certificates() {

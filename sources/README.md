@@ -6,8 +6,8 @@ Select your installed Vault Server version. Each free download includes open-sou
 
 | Version | Sources | Notices | SHA-256 |
 | --- | --- | --- | --- |
-| 1.0.7 (213) | [ZIP](1.0.7/VaultServer-1.0.7-sources-composants.zip) | [FR](1.0.7/NOTICE-FR.txt) · [EN](1.0.7/NOTICE-EN.txt) | [SHA256SUMS](1.0.7/SHA256SUMS) |
-| 1.0.14 (220) · préversion / preview | [ZIP](1.0.14/VaultServer-1.0.14-sources-composants.zip) | [FR](1.0.14/NOTICE-FR.txt) · [EN](1.0.14/NOTICE-EN.txt) | [SHA256SUMS](1.0.14/SHA256SUMS) |
+| 1.0.7 (213) | [Code](1.0.7/README.md) · [ZIP](1.0.7/VaultServer-1.0.7-sources-composants.zip) | [FR](1.0.7/NOTICE-FR.txt) · [EN](1.0.7/NOTICE-EN.txt) | [SHA256SUMS](1.0.7/SHA256SUMS) |
+| 1.0.14 (220) · préversion / preview | [Code](1.0.14/README.md) · [ZIP](1.0.14/VaultServer-1.0.14-sources-composants.zip) | [FR](1.0.14/NOTICE-FR.txt) · [EN](1.0.14/NOTICE-EN.txt) | [SHA256SUMS](1.0.14/SHA256SUMS) |
 
 ## Périmètre du dépôt / Repository scope
 

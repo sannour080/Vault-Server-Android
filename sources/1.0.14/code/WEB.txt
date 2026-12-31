@@ -1,0 +1,5 @@
+Coffre web v2026.11.5 • 304 fichiers identiques à la distribution de référence vérifiée avec sha256sums.txt
+https://github.com/dani-garcia/bw_web_builds/releases/tag/v2026.11.5
+La recette Dockerfile désigne le dépôt Bitwarden clients au commit 6f96561e1b7b5a04f1911979212d1bca73f4d44d.
+https://github.com/bitwarden/clients/tree/6f96561e1b7b5a04f1911979212d1bca73f4d44d
+Sources sans le sous-dossier bitwarden_license. Les avis JavaScript extraits de la version distribuée figurent dans notices.
