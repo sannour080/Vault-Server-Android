@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="1050" viewBox="0 0 680 1050" font-family="Arial, sans-serif" text-anchor="middle" fill="#142e50">
+<title>Vault Server sur Android — architecture technique</title>
+<desc>Le service Android configure et supervise Vaultwarden. Les clients communiquent avec le serveur en HTTPS, par relais local ou sur l’interface réseau active. Vaultwarden utilise SQLite sur le téléphone.</desc>
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5 0 7Z" fill="#426388"/></marker>
+</defs>
+<rect width="680" height="1050" rx="26" fill="#f3f7fc"/>
+<g font-size="26" font-weight="bold" text-anchor="start"><text x="30" y="46">01   Démarrage et supervision</text><text x="30" y="563">02   Connexion et synchronisation</text></g>
+<rect x="28" y="70" width="624" height="142" rx="18" fill="#1856bd"/>
+<text x="340" y="110" font-size="28" fill="white" font-weight="bold">Vault Server · service Android</text>
+<g fill="#eaf3ff" font-size="22"><text x="340" y="149">Choix du réseau • Certificats TLS</text><text x="340" y="181">Configuration • Sauvegardes</text></g>
+<g stroke="#426388" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M184 212V298"/><path d="M184 373V418"/>
+<path d="M495 419V216" stroke-dasharray="8 6"/>
+</g>
+<g fill="#f3f7fc"><rect x="36" y="238" width="298" height="34"/><rect x="365" y="269" width="262" height="94"/></g>
+<g font-size="21" fill="#355477"><text x="184" y="262">Paramètres de démarrage</text><text x="495" y="295">Journaux du serveur</text><text x="495" y="325">et réponse au contrôle</text><text x="495" y="352">de disponibilité HTTPS</text></g>
+<rect x="28" y="302" width="312" height="71" rx="14" fill="#fff" stroke="#abc2df" stroke-width="2"/>
+<text x="184" y="331" font-size="22" font-weight="bold">Engine Guard</text><text x="184" y="357" font-size="20">Lanceur du moteur</text>
+<rect x="28" y="422" width="624" height="80" rx="16" fill="#076550"/>
+<text x="340" y="456" fill="white" font-size="26" font-weight="bold">Vaultwarden · processus distinct</text>
+<text x="340" y="485" fill="#e1f6ef" font-size="21">Serveur Rust exécuté sur le téléphone</text>
+<rect x="28" y="588" width="624" height="67" rx="15" fill="#142e50"/>
+<text x="340" y="630" fill="white" font-size="24" font-weight="bold">Client Bitwarden ou navigateur Web</text>
+<g fill="none" stroke="#426388" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)">
+<path d="M178 660V705"/><path d="M502 660V705"/><path d="M178 797V842"/><path d="M502 797V842"/><path d="M340 921V965"/>
+</g>
+<g fill="#fff" stroke="#abc2df" stroke-width="2"><rect x="28" y="710" width="300" height="82" rx="14"/><rect x="352" y="710" width="300" height="82" rx="14"/></g>
+<g font-size="22" font-weight="bold"><text x="178" y="744">Sur le téléphone</text><text x="502" y="744">Autre appareil</text></g>
+<g font-size="21"><text x="178" y="774">Relais local</text><text x="502" y="774">Wi-Fi ou VPN actif</text></g>
+<g font-size="20" fill="#1856bd" font-weight="bold"><text x="238" y="827">HTTPS</text><text x="562" y="827">HTTPS</text></g>
+<rect x="28" y="847" width="624" height="69" rx="15" fill="#076550"/>
+<text x="340" y="890" fill="white" font-size="24" font-weight="bold">Vaultwarden · API et coffre Web</text>
+<rect x="86" y="970" width="508" height="58" rx="14" fill="#dcf4ec" stroke="#81cdb8"/>
+<text x="340" y="1007" fill="#076550" font-size="23" font-weight="bold">Base SQLite sur le téléphone</text>
+</svg>
