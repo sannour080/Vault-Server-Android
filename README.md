@@ -15,6 +15,12 @@ Vaultwarden personnel, compatible avec Bitwarden.
 - Accès à distance via VPN
 - Connexion HTTPS
 
+## Sources et licences
+
+Vault Server intègre Vaultwarden 1.38.0 sous GNU AGPLv3. Les sources des composants libres, les modifications et les instructions de compilation sont accessibles gratuitement.
+
+**[Sources de la version 1.0.7 (ZIP)](sources/1.0.7/VaultServer-1.0.7-sources-composants.zip)** · [Licence AGPLv3](sources/1.0.7/AGPL-3.0.txt) · [Toutes les versions et notices / Source code and licenses](sources/README.md)
+
 ## Découvrez l'application
 
 <p align="center">

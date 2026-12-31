@@ -1,0 +1,16 @@
+# Public component releases only. New files require review.
+*
+!/.gitignore
+!/1.0.7/
+!/1.0.14/
+!/README.md
+!/1.0.7/AGPL-3.0.txt
+!/1.0.7/NOTICE-EN.txt
+!/1.0.7/NOTICE-FR.txt
+!/1.0.7/SHA256SUMS
+!/1.0.7/VaultServer-1.0.7-sources-composants.zip
+!/1.0.14/AGPL-3.0.txt
+!/1.0.14/NOTICE-EN.txt
+!/1.0.14/NOTICE-FR.txt
+!/1.0.14/SHA256SUMS
+!/1.0.14/VaultServer-1.0.14-sources-composants.zip
