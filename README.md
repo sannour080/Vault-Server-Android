@@ -15,6 +15,12 @@ Vaultwarden personnel, compatible avec Bitwarden.
 - Accès à distance via VPN
 - Connexion HTTPS
 
+## Comment fonctionne Vault Server ?
+
+<p align="center">
+  <a href="fonctionnement.svg"><img src="fonctionnement.svg" width="600" alt="Vault Server configure et lance Vaultwarden sur Android. Le coffre est accessible en HTTPS sur ce téléphone, sur le même Wi-Fi ou par VPN privé, depuis Bitwarden ou un navigateur."></a>
+</p>
+
 ## Sources et licences
 
 Vault Server intègre Vaultwarden 1.38.0 sous GNU AGPLv3. Les sources des composants libres, les modifications et les instructions de compilation sont accessibles gratuitement.
