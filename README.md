@@ -21,6 +21,38 @@ Vaultwarden personnel, compatible avec Bitwarden.
   <a href="architecture-technique.svg"><img src="architecture-technique.svg" width="680" alt="Vault Server configure et supervise Vaultwarden dans un processus distinct via Engine Guard. Les clients accèdent au serveur en HTTPS par le relais local, le Wi-Fi ou le VPN. La base SQLite reste sur le téléphone."></a>
 </p>
 
+## Principes de fonctionnement
+
+**Vault Server** configure et supervise le serveur depuis Android. **Vaultwarden** héberge le coffre et synchronise les données avec les clients Bitwarden.
+
+- **Exécution native.** Sur un téléphone Android ARM64 compatible, Vaultwarden fonctionne dans un processus distinct, sans conteneur ni machine virtuelle Linux supplémentaire.
+- **Stockage local.** Vaultwarden conserve la base SQLite sur le téléphone. Vault Server gère les sauvegardes manuelles ou automatiques et la restauration.
+- **Accès HTTPS.** Vault Server prépare les certificats. Selon le mode choisi, vous accédez au coffre depuis le téléphone, le réseau Wi-Fi de confiance ou un VPN privé.
+- **Supervision.** Le service Android surveille le processus et les changements de réseau. Il peut reconfigurer ou suspendre le serveur selon les accès autorisés.
+
+## Séquence de démarrage
+
+Lorsque vous appuyez sur **Démarrer**, Vault Server prépare le téléphone avant de lancer Vaultwarden. Voici les étapes d’un démarrage réussi.
+
+```mermaid
+sequenceDiagram
+    participant A as Vault Server
+    participant V as Vaultwarden
+    participant D as SQLite
+    A->>A: Vérifier le réseau et le mode autorisé
+    A->>A: Préparer le stockage et les certificats TLS
+    A->>V: Lancer le moteur via Engine Guard
+    V->>D: Ouvrir ou créer la base locale
+    D-->>V: Base disponible
+    V->>V: Ouvrir le service HTTPS
+    A->>V: Vérifier la disponibilité en HTTPS
+    V-->>A: Confirmer la disponibilité
+    A->>A: Démarrer le relais local
+    A->>A: Afficher le statut « En ligne »
+```
+
+Le contrôle HTTPS confirme que le serveur répond sur le téléphone. Pour accéder au coffre depuis un autre appareil, celui-ci doit aussi pouvoir joindre le serveur et reconnaître son certificat.
+
 ## Sources et licences
 
 Vault Server intègre Vaultwarden 1.38.0 sous GNU AGPLv3. Les sources des composants libres, les modifications et les instructions de compilation sont accessibles gratuitement.
