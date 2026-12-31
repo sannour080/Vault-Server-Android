@@ -4,7 +4,7 @@
 
 **Hébergez votre coffre sur votre téléphone Android.** Vault Server configure et lance Vaultwarden sur votre téléphone. Vous utilisez ensuite Bitwarden pour consulter et synchroniser vos mots de passe, sans VPS, NAS ni ordinateur dédié.
 
-[Participer au test](#participer-au-test) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences)
+[Participer au test](#participer-au-test) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences) · [Remerciements](#remerciements)
 
 ## Trois modes d’accès
 
@@ -101,10 +101,20 @@ Le contrôle HTTPS confirme que le serveur répond sur le téléphone. Pour acc�
 
 ## Sources et licences
 
-Vault Server intègre **Vaultwarden 1.38.0** sous [GNU AGPLv3](sources/1.0.14/AGPL-3.0.txt). Ce dépôt fournit les sources des composants libres, les modifications apportées et les instructions de compilation. Le code de l’interface Android est exclu de ces archives.
+Vault Server s’appuie sur [**Vaultwarden 1.38.0**](https://github.com/dani-garcia/vaultwarden/tree/1.38.0), le serveur libre qui héberge votre coffre et synchronise vos données avec les clients Bitwarden.
+
+Vaultwarden est distribué sous la [GNU Affero General Public License, version 3 uniquement (AGPLv3)](sources/1.0.14/AGPL-3.0.txt). Cette licence vous permet d’utiliser, d’étudier, de modifier et de redistribuer Vaultwarden dans le respect de ses conditions.
+
+Vous trouverez ci-dessous les sources des composants libres, les modifications apportées, les instructions de compilation et les notices de licence. Chaque composant conserve sa propre licence. Les archives ne contiennent pas le code de l’interface Android de Vault Server.
 
 ### Version 1.0.14 · préversion
 
 - [Parcourir les sources sur GitHub](sources/1.0.14/README.md)
 - [Télécharger les sources au format ZIP](https://raw.githubusercontent.com/sannour080/Vault-Server-Android/main/sources/1.0.14/VaultServer-1.0.14-sources-composants.zip) · [Vérifier les empreintes SHA-256](sources/1.0.14/SHA256SUMS)
 - [Consulter les notices et les archives des versions précédentes](sources/README.md)
+
+## Remerciements
+
+Un grand merci à toutes celles et ceux qui développent et maintiennent [Vaultwarden](https://github.com/dani-garcia/vaultwarden). C’est grâce à votre travail que Vault Server peut proposer à chacun d’héberger son coffre directement sur son téléphone Android.
+
+Merci aussi aux membres de la communauté qui testent les versions, signalent les problèmes et enrichissent la documentation. Vous rendez l’auto-hébergement plus accessible à tous.
