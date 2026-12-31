@@ -1,12 +1,9 @@
 # Vault Server Android — Sources et licences / Source code and licenses
 
-Sélectionnez la version de Vault Server installée. Les archives sont gratuites et contiennent les sources des composants libres, les modifications locales, les instructions de compilation et les avis de licence.
-
-Select your installed Vault Server version. Each free download includes open-source component sources, local changes, build instructions and license notices.
+[Parcourir les sources de la version 1.0.14](1.0.14/README.md) · [Browse source files](1.0.14/code/)
 
 | Version | Sources | Notices | SHA-256 |
 | --- | --- | --- | --- |
-| 1.0.7 (213) | [Code](1.0.7/README.md) · [ZIP](1.0.7/VaultServer-1.0.7-sources-composants.zip) | [FR](1.0.7/NOTICE-FR.txt) · [EN](1.0.7/NOTICE-EN.txt) | [SHA256SUMS](1.0.7/SHA256SUMS) |
 | 1.0.14 (220) · préversion / preview | [Code](1.0.14/README.md) · [ZIP](1.0.14/VaultServer-1.0.14-sources-composants.zip) | [FR](1.0.14/NOTICE-FR.txt) · [EN](1.0.14/NOTICE-EN.txt) | [SHA256SUMS](1.0.14/SHA256SUMS) |
 
 ## Périmètre du dépôt / Repository scope
@@ -24,3 +21,7 @@ These archives cover the open-source components shipped with Vault Server. They 
 Après extraction, consultez README.txt, WEB.txt et le dossier notices. Chaque composant conserve sa propre licence. Ce dépôt couvre les composants libres de Vault Server.
 
 After extraction, see README.txt, WEB.txt and the notices directory. Each component retains its own license. This repository covers the open-source components of Vault Server.
+
+## Archives
+
+[Versions antérieures · ZIP et notices / Previous releases](https://github.com/sannour080/Vault-Server-Android/tree/2e8e8fcb2ecc17367c2b8ff193f237191cccde7f/sources)

@@ -1,4 +1,0 @@
-#!/usr/bin/python3
-import sys,os
-args=[s.replace('/crt1.o','/rcrt1.o').replace('/crtbegin.o','/crtbeginS.o').replace('/crtend.o','/crtendS.o') for s in sys.argv[1:]]
-os.execv(os.environ['PIE_LLD'],['ld.lld',*args,'-pie','--no-dynamic-linker','-z','text'])

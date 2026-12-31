@@ -1,1 +1,0 @@
--- SQLite already keeps fractional seconds and compares text exactly, only MySQL needed the change
