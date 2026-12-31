@@ -1,31 +1,46 @@
-Vault Server for Android
+# Vault Server pour Android
 
-Your phone. Your server. Your passwords.
+![Vault Server](vault-server-banner.png)
 
-Turn your Android smartphone into a personal Vaultwarden server.
+## Votre téléphone. Votre serveur. Votre coffre.
 
-- No VPS required
-- No NAS required
-- No dedicated computer
-- Bitwarden compatibility
-- Local network and remote VPN access
+Transformez votre smartphone Android en serveur
+Vaultwarden personnel, compatible avec Bitwarden.
 
-Join our Alpha Testing Program
+- Aucun VPS nécessaire
+- Aucun NAS nécessaire
+- Aucun ordinateur dédié
+- Accès direct depuis votre téléphone
+- Accès depuis votre réseau local Wi-Fi
+- Accès à distance via VPN
+- Connexion HTTPS
 
-We are looking for Android testers to help improve Vault Server before its official release.
+## Découvrez l'application
 
-Step 1 — Join our testing community
+<p align="center">
+  <img src="vault-server-local.png" width="30%">
+  <img src="vault-server-wifi.png" width="30%">
+  <img src="vault-server-vpn.png" width="30%">
+</p>
+
+## Recherche de testeurs Android — Version Alpha
+
+Participez au développement de Vault Server
+avant son lancement officiel.
+
+### 1. Rejoindre le groupe des testeurs
 
 https://groups.google.com/g/vault-server--testeurs-android
 
-Step 2 — Join the Alpha test
+### 2. Participer au programme de test
 
 https://play.google.com/apps/testing/fr.nmultiservices.vaultserver
 
-Step 3 — Install Vault Server
+### 3. Installer l'application
 
 https://play.google.com/store/apps/details?id=fr.nmultiservices.vaultserver
 
-Use the same Google account for all three steps.
+Utilisez le même compte Google pour les trois étapes.
 
-Your feedback matters. Help us build a better self-hosted password vault experience on Android.
+Vos retours, suggestions et signalements contribueront
+directement à l'amélioration de Vault Server.
