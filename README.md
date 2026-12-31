@@ -4,7 +4,7 @@
 
 **Hébergez votre coffre sur votre téléphone Android.** Vault Server configure et lance Vaultwarden sur votre téléphone. Vous utilisez ensuite Bitwarden pour consulter et synchroniser vos mots de passe, sans VPS, NAS ni ordinateur dédié.
 
-[Participer au test](#participer-au-test) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences)
+[Participer au test](#participer-au-test) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences)
 
 ## Trois modes d’accès
 
@@ -34,6 +34,28 @@ La version **alpha** est disponible sur Google Play pour les testeurs. Utilisez 
 
 **Un retour à partager ?** [Poser une question](https://github.com/sannour080/Vault-Server-Android/discussions) ou [signaler un problème](https://github.com/sannour080/Vault-Server-Android/issues/new). Précisez la version d’Android, le mode d’accès et l’étape concernée. Ne publiez aucun mot de passe, code d’accès ou contenu du coffre.
 
+## Sauvegardes du coffre
+
+Dans **Paramètres → Sauvegardes**, vous pouvez créer une copie chiffrée du coffre à la demande ou programmer des sauvegardes régulières.
+
+| Mode | Marche à suivre |
+| --- | --- |
+| **Manuel** | Touchez **Sauvegarde manuelle**, suivez les étapes de chiffrement, puis choisissez où enregistrer le fichier. |
+| **Automatique** | Ouvrez **Dossier et phrase secrète**, choisissez la destination et définissez la phrase de chiffrement. Activez **Sauvegarde automatique**, puis réglez la **Fréquence**. |
+
+Vous pouvez programmer une sauvegarde **toutes les 1, 3, 6 ou 12 heures**, **tous les jours**, **tous les 2 jours** ou **chaque semaine**.
+
+Consultez **Dernière sauvegarde** pour vérifier le résultat. Conservez une copie de la sauvegarde hors du téléphone et gardez la phrase secrète séparément. Vous en aurez besoin pour restaurer le coffre.
+
+## Verrouillage de Vault Server
+
+Le verrouillage protège l’accès aux paramètres et à l’administration du serveur. Votre mot de passe principal Bitwarden reste celui du coffre.
+
+1. **Déverrouillage Android.** Activez le verrouillage de l’application dans les paramètres. Utilisez le code de votre téléphone ou activez **Empreinte digitale** sur un appareil compatible.
+2. **Double authentification facultative.** Activez **Double authentification** et suivez le guide de configuration. Après le déverrouillage Android, Vault Server vous demandera aussi un code temporaire généré par Google Authenticator.
+
+Conservez le code de secours en lieu sûr pour pouvoir accéder à l’administration si vous perdez l’accès à votre application d’authentification.
+
 ## Principes de fonctionnement
 
 | Composant | Rôle |
@@ -42,7 +64,7 @@ La version **alpha** est disponible sur Google Play pour les testeurs. Utilisez 
 | **Vaultwarden** | Héberge le coffre, utilise une base SQLite locale et répond aux demandes de synchronisation. |
 | **Bitwarden** | Permet de consulter et de modifier les identifiants depuis l’application ou l’extension de navigateur. |
 
-Sur un téléphone Android ARM64 compatible, Vaultwarden s’exécute dans un processus distinct, sans conteneur ni machine virtuelle Linux supplémentaire. Vault Server permet de planifier les sauvegardes, de les lancer manuellement et de restaurer le coffre.
+Sur un téléphone Android ARM64 compatible, Vaultwarden s’exécute dans un processus distinct, sans conteneur ni machine virtuelle Linux supplémentaire.
 
 ## Architecture technique
 
