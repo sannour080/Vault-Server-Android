@@ -1,9 +1,10 @@
 # Vault Server Android — Sources et licences / Source code and licenses
 
-[Parcourir les sources de la version 1.0.14](1.0.14/README.md) · [Browse source files](1.0.14/code/)
+[Parcourir les sources de la version 1.0.26](1.0.26/README.md) · [Browse source files](1.0.26/README.md)
 
 | Version | Sources | Notices | SHA-256 |
 | --- | --- | --- | --- |
+| 1.0.26 (232) · préversion / preview | [Code](1.0.26/README.md) · [ZIP](1.0.26/VaultServer-1.0.26-sources-composants.zip) | [FR](1.0.26/NOTICE-FR.txt) · [EN](1.0.26/NOTICE-EN.txt) | [SHA256SUMS](1.0.26/SHA256SUMS) |
 | 1.0.14 (220) · préversion / preview | [Code](1.0.14/README.md) · [ZIP](1.0.14/VaultServer-1.0.14-sources-composants.zip) | [FR](1.0.14/NOTICE-FR.txt) · [EN](1.0.14/NOTICE-EN.txt) | [SHA256SUMS](1.0.14/SHA256SUMS) |
 
 ## Périmètre du dépôt / Repository scope

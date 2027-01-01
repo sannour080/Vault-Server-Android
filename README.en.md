@@ -44,7 +44,7 @@ All modes use HTTPS. The phone must stay on and the server must be reachable for
 <details>
 <summary>Changing networks and returning to local access</summary>
 
-At home, Vault Server advertises `https://vaultserver.local:8223` via mDNS so compatible devices can find the phone when its IP changes. To return to local access, disconnect the VPN and select **Ce téléphone**. Check the mode after a network change because a recognized VPN may take priority.
+At home, Vault Server advertises `https://vaultserver.local:8223` via mDNS so compatible devices can find the phone when its IP changes. New installations start in **Ce téléphone**. You can select it even with a VPN running. Tapping an address on the phone opens `https://127.0.0.1:8223`. Copy the displayed Wi-Fi or VPN address for other devices.
 
 </details>
 
@@ -55,7 +55,7 @@ Vault Server prepares certificates, configures networking and monitors the serve
 <details>
 <summary>Architecture diagram (French)</summary>
 
-On ARM64 Android, Vaultwarden runs without a container or separate Linux VM. When networks change, Vault Server checks access rules and may reconfigure or suspend the server.
+On ARM64 Android, Vaultwarden runs without a container or separate Linux VM. Switching modes keeps the local server running. The old network relay closes before a new one opens. Vault auto-lock still applies.
 
 <p align="center">
   <a href="architecture-technique.svg"><img src="architecture-technique.svg" width="680" alt="Vault Server architecture"></a>
@@ -89,7 +89,11 @@ The HTTPS check confirms local availability. Other devices need network access a
 
 ## Security and transparency
 
-Local mode restricts incoming vault access to the phone. It does not block all outbound connections. Before installing, verify the signature and compare the APK’s SHA-256 digest with the published value.
+In **Ce téléphone**, the vault listens on loopback. The launcher restricts outbound connections from Vaultwarden. Icon downloads and manual GitHub checks are suspended. Browsers, backup providers and other Android services retain their own network access.
+
+**Website icons** are off by default. In Home or Anywhere mode, enable them in **Settings → Privacy** to allow HTTPS requests to the sites. Those sites can see your IP address. Icons and domain names are cached on the phone. Refresh the vault after download. Cached icons remain available offline.
+
+Before installing, verify the signature and compare the APK’s SHA-256 digest with the published value.
 
 - [VirusTotal](https://www.virustotal.com/) lets you look up the digest or scan the public APK with multiple antivirus engines.
 - [Triage](https://tria.ge/) lets you observe behavior and network activity in an isolated environment.
@@ -101,11 +105,13 @@ These checks cannot rule out every risk.
 ## Download and installation
 
 <p align="center">
-  <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk"><strong>⬇ Download Vault Server 1.0.25 for Android</strong></a><br>
-  Android 14+ · ARM64 · Pre-release · <a href="https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25">Release notes</a> · <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk.sha256">SHA-256</a>
+  <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.26/VaultServer-1.0.26.apk"><strong>⬇ Download Vault Server 1.0.26 for Android</strong></a><br>
+  Android 14+ · ARM64 · Pre-release · <a href="https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.26">Release notes</a> · <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.26/VaultServer-1.0.26.apk.sha256">SHA-256</a>
 </p>
 
-> **Test release.** Use a dummy account and sample data. Some features have restrictions on extended use.
+> **Upgrading from GitHub 1.0.25** — Back up your vault on another device and keep your passphrase separately. Install the APK over the existing app. Do not uninstall or clear app data. If Android refuses the update, keep your current installation.
+>
+> **Test release** — Use a dummy account and sample data. Local access stays free. Updating does not reset the 14-day Home and Anywhere trial.
 
 1. Open the verified APK on the phone to install it.
 2. Select **Ce téléphone**, verify the certificate and install it using the wizard.
@@ -135,10 +141,10 @@ Check **Dernière sauvegarde**. Keep a copy off the phone and store the passphra
 
 [Ask a question](https://github.com/sannour080/Vault-Server-Android/discussions) or [report an issue](https://github.com/sannour080/Vault-Server-Android/issues/new). Include your Android version, access mode and the step involved. Remove credentials and vault data.
 
-[Vaultwarden 1.38.0](https://github.com/dani-garcia/vaultwarden/tree/1.38.0) is licensed under [AGPL-3.0-only](sources/1.0.14/AGPL-3.0.txt). Vault Server 1.0.25 uses the open-source components archived under 1.0.14. Their licenses, changes and build instructions are included. The Android interface source is private.
+[Vaultwarden 1.38.0](https://github.com/dani-garcia/vaultwarden/tree/1.38.0) is licensed under [AGPL-3.0-only](sources/1.0.14/AGPL-3.0.txt). The 1.0.26 archive includes the updated launcher and the other open-source components. Their licenses, changes and build instructions are included. The Android interface source is private.
 
-- [Browse sources](sources/1.0.14/README.md)
-- [Download source ZIP](https://raw.githubusercontent.com/sannour080/Vault-Server-Android/main/sources/1.0.14/VaultServer-1.0.14-sources-composants.zip) · [Verify SHA-256 checksums](sources/1.0.14/SHA256SUMS)
+- [Browse sources](sources/1.0.26/README.md)
+- [Download source ZIP](https://raw.githubusercontent.com/sannour080/Vault-Server-Android/main/sources/1.0.26/VaultServer-1.0.26-sources-composants.zip) · [Verify SHA-256 checksums](sources/1.0.26/SHA256SUMS)
 - [Notices and previous releases](sources/README.md)
 
 Thank you to the [Vaultwarden](https://github.com/dani-garcia/vaultwarden) maintainers and everyone testing Vault Server, reporting issues and improving the documentation.

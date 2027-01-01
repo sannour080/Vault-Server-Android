@@ -50,7 +50,7 @@ En mode **À la maison**, Vault Server annonce automatiquement le nom local `htt
 
 Sur un ordinateur, `127.0.0.1` désigne cet ordinateur, pas le téléphone.
 
-**Pour revenir à un usage local**, déconnectez le VPN s’il est actif, puis choisissez **Ce téléphone**. Vérifiez le mode affiché après un changement de réseau, car un VPN reconnu peut reprendre la priorité.
+**Ce téléphone** est sélectionné à la première installation. Vous pouvez y revenir sans couper votre VPN. Sur le téléphone, touchez une adresse pour ouvrir le coffre à `https://127.0.0.1:8223`. Pour un autre appareil, copiez l’adresse Wi-Fi ou VPN affichée.
 
 </details>
 
@@ -73,7 +73,7 @@ Le premier volet du schéma montre comment Android lance et supervise le moteur.
   <a href="architecture-technique.svg"><img src="architecture-technique.svg" width="680" alt="Vault Server configure et supervise Vaultwarden dans un processus distinct via Engine Guard. Les clients accèdent au serveur en HTTPS par le relais local, le Wi-Fi ou le VPN. La base SQLite reste sur le téléphone."></a>
 </p>
 
-En cas de changement de réseau, Vault Server vérifie les accès autorisés. Il peut reconfigurer le serveur ou suspendre son fonctionnement.
+En cas de changement de réseau, Vault Server vérifie les accès autorisés. Lors du passage entre les trois modes, le relais local reste actif. Le relais réseau précédent se ferme avant l’ouverture du nouvel accès autorisé. Le verrouillage automatique du coffre reste indépendant.
 
 </details>
 
@@ -105,7 +105,9 @@ Le contrôle HTTPS confirme que le serveur répond sur le téléphone. Pour acc�
 
 ## Sécurité et transparence
 
-Le mode local limite l’accès au coffre à ce téléphone. Il ne bloque pas toutes les communications sortantes.
+En mode **Ce téléphone**, le coffre reste sur la boucle locale. Le lanceur filtre les connexions sortantes de Vaultwarden. La récupération des icônes et la vérification manuelle sur GitHub sont suspendues. Le navigateur, le fournisseur de sauvegarde et les autres services Android gardent leurs propres accès réseau.
+
+**Icônes des sites** — L’option est désactivée par défaut. En mode Maison ou Partout, activez-la dans **Paramètres → Confidentialité** pour autoriser les requêtes HTTPS vers les sites concernés. Ces sites peuvent voir votre adresse IP. Les logos et les noms de domaine sont conservés sur le téléphone. Actualisez le coffre après le téléchargement. Les logos enregistrés restent disponibles hors connexion.
 
 Avant d’installer l’APK, comparez son empreinte SHA-256 à celle de la version publiée et vérifiez sa signature.
 
@@ -119,11 +121,13 @@ Ces vérifications ne garantissent pas l’absence de risques.
 ## Téléchargement et installation
 
 <p align="center">
-  <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk"><strong>⬇ Télécharger Vault Server 1.0.25 pour Android</strong></a><br>
-  Android 14+ · ARM64 · Préversion · <a href="https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25">Notes de version</a> · <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk.sha256">SHA-256</a>
+  <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.26/VaultServer-1.0.26.apk"><strong>⬇ Télécharger Vault Server 1.0.26 pour Android</strong></a><br>
+  Android 14+ · ARM64 · Préversion · <a href="https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.26">Notes de version</a> · <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.26/VaultServer-1.0.26.apk.sha256">SHA-256</a>
 </p>
 
-> **Version de test.** Utilisez un compte fictif et des données sans valeur. Certaines fonctionnalités de cette version de test sont soumises à des restrictions dans le cadre d’une utilisation prolongée.
+> **Mise à jour depuis la 1.0.25 GitHub** — Sauvegardez le coffre sur un autre appareil, conservez la phrase secrète séparément, puis installez l’APK par-dessus la version existante. Ne désinstallez rien et n’effacez pas les données. Si Android refuse la mise à jour, gardez la version installée.
+>
+> **Préversion** — Utilisez un compte fictif pour vos essais. L’accès local reste gratuit. L’essai de 14 jours pour Maison et Partout ne redémarre pas lors de la mise à jour.
 
 1. Après vérification, ouvrez l’APK sur votre téléphone pour l’installer.
 2. Choisissez **Ce téléphone**, vérifiez le certificat et installez-le avec l’assistant.
@@ -167,10 +171,10 @@ Vault Server s’appuie sur [**Vaultwarden 1.38.0**](https://github.com/dani-gar
 
 Vaultwarden est distribué sous la [GNU Affero General Public License, version 3 uniquement (AGPLv3)](sources/1.0.14/AGPL-3.0.txt). Cette licence vous permet d’utiliser, d’étudier, de modifier et de redistribuer Vaultwarden dans le respect de ses conditions.
 
-Les archives de la version 1.0.25 reprennent les composants libres de la version 1.0.14, leurs modifications et les instructions de compilation. Chaque composant conserve sa licence. Le code de l’interface Android est privé.
+L’archive 1.0.26 inclut le lanceur mis à jour, les sources des composants libres, les modifications et les instructions de compilation. Chaque composant conserve sa licence. Le code de l’interface Android est privé.
 
-- [Parcourir les sources sur GitHub](sources/1.0.14/README.md)
-- [Télécharger les sources au format ZIP](https://raw.githubusercontent.com/sannour080/Vault-Server-Android/main/sources/1.0.14/VaultServer-1.0.14-sources-composants.zip) · [Vérifier les empreintes SHA-256](sources/1.0.14/SHA256SUMS)
+- [Parcourir les sources sur GitHub](sources/1.0.26/README.md)
+- [Télécharger les sources au format ZIP](https://raw.githubusercontent.com/sannour080/Vault-Server-Android/main/sources/1.0.26/VaultServer-1.0.26-sources-composants.zip) · [Vérifier les empreintes SHA-256](sources/1.0.26/SHA256SUMS)
 - [Consulter les notices et les archives des versions précédentes](sources/README.md)
 
 Merci à l’équipe de [Vaultwarden](https://github.com/dani-garcia/vaultwarden) et à toutes les personnes qui testent Vault Server, signalent des problèmes et améliorent la documentation.

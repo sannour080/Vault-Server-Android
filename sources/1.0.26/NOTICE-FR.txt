@@ -1,0 +1,5 @@
+Vault Server Android 1.0.26 (232)
+Vault Server inclut Vaultwarden 1.38.0, distribué sous GNU AGPL version 3 uniquement, avec une adaptation de Rocket HTTP pour le traitement des échecs de négociation TLS. Le coffre Web 2026.11.5 a été adapté pour afficher le lien vers les sources.
+Les sources des composants libres, les instructions de compilation et les avis de licence sont accessibles gratuitement dans l’application via Aide → Licences et sources → Exporter, et dans le coffre Web via « Sources et licences ». Le téléchargement ne requiert pas de compte dans le coffre.
+Archive à joindre à la distribution : VaultServer-1.0.26-sources-composants.zip
+Les droits sur les composants libres sont régis par leurs licences respectives. Les conditions commerciales de Vault Server ne restreignent pas ces droits. Les composants sont fournis sans garantie dans les limites prévues par leurs licences.
