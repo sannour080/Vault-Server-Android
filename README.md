@@ -22,6 +22,14 @@ Vault Server héberge Vaultwarden sur Android. Utilisez Bitwarden sur ce même t
 
 Commencez sur votre téléphone avec `localhost`, sans VPN et sans exposer votre coffre sur Internet. Activez le Wi-Fi de confiance ou votre VPN privé uniquement pour synchroniser d’autres appareils.
 
+> **Travaux en cours · Mode local strict**
+>
+> **À l’étude — fonctionnalité non disponible dans la version actuelle.** Le mode local limite déjà l’accès au coffre à ce téléphone via `localhost`. L’option envisagée viserait aussi à bloquer les connexions sortantes de Vault Server et à désactiver les vérifications externes automatiques.
+>
+> L’objectif est de pouvoir utiliser le coffre sans Internet, Wi-Fi ni VPN, puis de réactiver les autres modes à la demande. Les essais prévus devront vérifier l’absence de trafic externe de l’application. Une procédure permettra aux utilisateurs de reproduire ces vérifications.
+>
+> [Suivre les annonces du projet](https://github.com/sannour080/Vault-Server-Android/discussions/categories/announcements)
+
 <p align="center">
   <a href="https://youtu.be/YV5mQOLelhI"><img src="https://i.ytimg.com/vi/YV5mQOLelhI/maxresdefault.jpg" width="600" alt="Voir la démonstration de Vaultwarden sur Android avec Vault Server"></a><br>
   <a href="https://youtu.be/YV5mQOLelhI"><strong>▶ Voir le tutoriel sur YouTube</strong></a> · 2 min 03 · Français

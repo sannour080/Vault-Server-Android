@@ -20,6 +20,14 @@ Host your vault on your Android phone and access it with Bitwarden. No VPS, NAS 
 
 Start with `localhost` on your phone. You do not need a VPN or a public server. Enable network access when you want to sync other devices.
 
+> **Project update · Strict local mode**
+>
+> **Under consideration — not available in the current release.** Local mode already limits vault access to this phone via `localhost`. The proposed option would also block outbound connections from Vault Server and disable automatic external checks.
+>
+> The goal is to use the vault without Internet access, Wi-Fi or a VPN and switch back to other modes on demand. Planned tests would check for external traffic from the app. We plan to document the steps so users can repeat these checks independently.
+>
+> [Follow project announcements](https://github.com/sannour080/Vault-Server-Android/discussions/categories/announcements)
+
 <p align="center">
   <a href="https://youtu.be/YV5mQOLelhI"><img src="https://i.ytimg.com/vi/YV5mQOLelhI/maxresdefault.jpg" width="600" alt="Vault Server for Android demo"></a><br>
   <a href="https://youtu.be/YV5mQOLelhI"><strong>▶  Watch the demo</strong></a> · 2 min 03 · French
