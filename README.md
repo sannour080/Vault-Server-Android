@@ -22,7 +22,7 @@
 
 **Self-host Vaultwarden on Android.** Vault Server turns your Android phone into a password vault server compatible with Bitwarden clients. Use localhost without a VPN or public Internet access. For other devices, choose trusted Wi-Fi or your own VPN. No VPS, NAS or dedicated computer required.
 
-[Participer au test](#participer-au-test) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences) · [Remerciements](#remerciements)
+[Installation directe](#installation-directe) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences) · [Remerciements](#remerciements)
 
 ## Comment utiliser Bitwarden sans NAS ni VPS ?
 
@@ -73,15 +73,9 @@ Le mode local limite l’accès au coffre à ce téléphone. Il ne bloque pas to
 
 Ces vérifications ne garantissent pas l’absence de risques. Vos analyses indépendantes, observations techniques et signalements de sécurité sont les bienvenus.
 
-## Participer au test
+## Installation directe
 
-**Installation directe** · [Télécharger l’APK 1.0.25](https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk) sans rejoindre le groupe Google. Vérifiez [la signature et l’empreinte du fichier](https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25) avant installation. Commencez avec un coffre de test.
-
-**Programme Google Play** · La version **alpha** est disponible sur Google Play pour les testeurs. Utilisez **le même compte Google** à chaque étape.
-
-1. [Rejoindre le groupe des testeurs Android](https://groups.google.com/g/vault-server--testeurs-android)
-2. [Accepter l’invitation au test sur Google Play](https://play.google.com/apps/testing/fr.nmultiservices.vaultserver)
-3. [Installer Vault Server sur le téléphone](https://play.google.com/store/apps/details?id=fr.nmultiservices.vaultserver)
+[Télécharger l’APK 1.0.25](https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk). Vérifiez [la signature et l’empreinte du fichier](https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25) avant installation. Commencez avec un coffre de test.
 
 **Première connexion.** Suivez l’assistant pour installer le certificat, puis appuyez sur **Démarrer**. Quand le serveur est en ligne, copiez l’adresse HTTPS affichée dans Vault Server. Dans Bitwarden, choisissez le serveur auto-hébergé et collez cette adresse.
 
