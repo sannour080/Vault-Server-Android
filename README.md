@@ -52,6 +52,27 @@ En mode **À la maison**, Vault Server annonce automatiquement le nom local `htt
 
 Les trois modes utilisent HTTPS. Pour synchroniser un autre appareil, le téléphone qui héberge le coffre doit rester allumé et le serveur doit être accessible.
 
+## 🔍 Sécurité, transparence et vérification indépendante
+
+Un coffre-fort de mots de passe mérite une attention particulière. Nous vous encourageons à vérifier vous-même le fichier téléchargé et à observer le fonctionnement de Vault Server sur votre téléphone.
+
+### Avant l’installation
+
+Comparez l’empreinte SHA-256 de votre APK avec celle publiée dans les notes de la version correspondante. Vous pouvez ensuite utiliser ces services indépendants.
+
+- **[VirusTotal](https://www.virustotal.com/)** permet de rechercher un rapport avec l’empreinte SHA-256 ou de soumettre l’APK à plusieurs moteurs antivirus.
+- **[Triage](https://tria.ge/)** permet d’exécuter l’APK dans un environnement isolé et d’examiner les connexions réseau observées pendant le test.
+
+> Les fichiers et les rapports soumis aux services publics peuvent être partagés. Soumettez uniquement l’APK public. Ne transmettez jamais votre coffre-fort, vos sauvegardes ou vos identifiants.
+
+### Après l’installation
+
+Créez un compte fictif avec des données sans valeur et commencez en mode local (`localhost`). Avec **[PCAPdroid](https://github.com/emanuele-f/PCAPdroid)**, vous pouvez filtrer les connexions de Vault Server et examiner les adresses IP et les noms de domaine visibles, directement sur Android, sans accès root.
+
+Le mode local limite l’accès au coffre à ce téléphone. Il ne bloque pas toutes les communications sortantes. Une connexion observée ne révèle pas à elle seule le contenu des échanges chiffrés.
+
+Ces vérifications ne garantissent pas l’absence de risques. Vos analyses indépendantes, observations techniques et signalements de sécurité sont les bienvenus.
+
 ## Participer au test
 
 **Installation directe** · [Télécharger l’APK 1.0.25](https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk) sans rejoindre le groupe Google. Vérifiez [la signature et l’empreinte du fichier](https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25) avant installation. Commencez avec un coffre de test.
