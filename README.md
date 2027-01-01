@@ -2,20 +2,31 @@
 
 ![Vault Server pour Android](vault-server-banner.png)
 
+**Votre téléphone héberge votre coffre.** En mode local, Bitwarden communique avec Vaultwarden sur le même appareil, sans VPS, NAS, ordinateur dédié ni VPN. Votre serveur n’a pas besoin d’être exposé sur Internet.
+
+<p align="center">
+  <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk"><strong>⬇ Télécharger Vault Server 1.0.25 pour Android · Download APK</strong></a><br>
+  Android 14+ · ARM64 · Préversion · <a href="https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25">Notes de version</a> · <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk.sha256">SHA-256</a>
+</p>
+
 <p align="center">
   <a href="https://youtu.be/YV5mQOLelhI"><img src="https://i.ytimg.com/vi/YV5mQOLelhI/maxresdefault.jpg" width="600" alt="Voir la démonstration de Vaultwarden sur Android avec Vault Server"></a><br>
   <a href="https://youtu.be/YV5mQOLelhI"><strong>▶ Voir le tutoriel sur YouTube · Watch the demo</strong></a> · 2 min 03 · Français
 </p>
 
-**Votre téléphone Android héberge votre coffre-fort de mots de passe.** Vault Server configure et lance le serveur Vaultwarden. Utilisez ensuite le gestionnaire de mots de passe Bitwarden pour consulter et synchroniser votre coffre en local, en Wi-Fi ou à distance via votre VPN.
-
-**Self-host Vaultwarden on Android.** Vault Server turns your Android phone into a password vault server compatible with Bitwarden clients. Access your vault on the same phone, over Wi-Fi or through your VPN. No VPS, NAS or dedicated computer required.
+**Self-host Vaultwarden on Android.** Vault Server turns your Android phone into a password vault server compatible with Bitwarden clients. Use localhost without a VPN or public Internet access. For other devices, choose trusted Wi-Fi or your own VPN. No VPS, NAS or dedicated computer required.
 
 [Participer au test](#participer-au-test) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences) · [Remerciements](#remerciements)
 
 ## Comment utiliser Bitwarden sans NAS ni VPS ?
 
-Le téléphone joue le rôle de serveur. Pour connecter Bitwarden, choisissez le mode d’accès dans Vault Server, puis copiez l’adresse HTTPS affichée dans les paramètres du serveur auto-hébergé de Bitwarden.
+**Sur ce téléphone uniquement.** Choisissez **Ce téléphone** dans Vault Server. Dans Bitwarden, sélectionnez le serveur auto-hébergé et collez l’adresse HTTPS affichée par l’application, `https://127.0.0.1:8223`. Cette adresse désigne le téléphone lui-même (*localhost*). Dans ce mode, le serveur écoute uniquement sur l’appareil.
+
+**Pour synchroniser un ordinateur**, sélectionnez **À la maison** et confirmez le réseau Wi-Fi de confiance. Sur l’ordinateur, utilisez l’adresse réseau affichée par Vault Server. L’adresse `127.0.0.1` y désignerait l’ordinateur lui-même. À distance, le mode **Partout** utilise votre VPN privé.
+
+**Pour revenir à un usage local**, déconnectez le VPN s’il est actif, puis choisissez **Ce téléphone**. Vérifiez le mode affiché après un changement de réseau, car un VPN reconnu peut reprendre la priorité.
+
+> **Sécurité** · Les connexions utilisent HTTPS. Vérifiez le certificat avant de l’installer, activez le [verrouillage de l’administration](#verrouillage-de-vault-server) et conservez une [sauvegarde chiffrée](#sauvegardes-du-coffre) sur un autre appareil.
 
 ## Trois modes d’accès
 
@@ -35,7 +46,9 @@ Les trois modes utilisent HTTPS. Pour synchroniser un autre appareil, le télép
 
 ## Participer au test
 
-La version **alpha** est disponible sur Google Play pour les testeurs. Utilisez **le même compte Google** à chaque étape.
+**Installation directe** · [Télécharger l’APK 1.0.25](https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk) sans rejoindre le groupe Google. Vérifiez [la signature et l’empreinte du fichier](https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25) avant installation. Commencez avec un coffre de test.
+
+**Programme Google Play** · La version **alpha** est disponible sur Google Play pour les testeurs. Utilisez **le même compte Google** à chaque étape.
 
 1. [Rejoindre le groupe des testeurs Android](https://groups.google.com/g/vault-server--testeurs-android)
 2. [Accepter l’invitation au test sur Google Play](https://play.google.com/apps/testing/fr.nmultiservices.vaultserver)
@@ -118,7 +131,9 @@ Vaultwarden est distribué sous la [GNU Affero General Public License, version 3
 
 Vous trouverez ci-dessous les sources des composants libres, les modifications apportées, les instructions de compilation et les notices de licence. Chaque composant conserve sa propre licence. Les archives ne contiennent pas le code de l’interface Android de Vault Server.
 
-### Version 1.0.14 · préversion
+### Composants libres de la version 1.0.25
+
+La version 1.0.25 reprend les composants libres archivés sous la référence 1.0.14. Les liens ci-dessous conservent cette référence.
 
 - [Parcourir les sources sur GitHub](sources/1.0.14/README.md)
 - [Télécharger les sources au format ZIP](https://raw.githubusercontent.com/sannour080/Vault-Server-Android/main/sources/1.0.14/VaultServer-1.0.14-sources-composants.zip) · [Vérifier les empreintes SHA-256](sources/1.0.14/SHA256SUMS)
