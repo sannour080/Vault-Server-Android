@@ -24,6 +24,8 @@
 
 **Pour synchroniser un ordinateur**, sélectionnez **À la maison** et confirmez le réseau Wi-Fi de confiance. Sur l’ordinateur, utilisez l’adresse réseau affichée par Vault Server. L’adresse `127.0.0.1` y désignerait l’ordinateur lui-même. À distance, le mode **Partout** utilise votre VPN privé.
 
+En mode **À la maison**, Vault Server annonce automatiquement le nom local `https://vaultserver.local:8223` via mDNS, ce qui permet aux appareils compatibles de retrouver votre coffre même si l’adresse IP du téléphone change, sans avoir à configurer une IP fixe sur votre box.
+
 **Pour revenir à un usage local**, déconnectez le VPN s’il est actif, puis choisissez **Ce téléphone**. Vérifiez le mode affiché après un changement de réseau, car un VPN reconnu peut reprendre la priorité.
 
 > **Sécurité** · Les connexions utilisent HTTPS. Vérifiez le certificat avant de l’installer, activez le [verrouillage de l’administration](#verrouillage-de-vault-server) et conservez une [sauvegarde chiffrée](#sauvegardes-du-coffre) sur un autre appareil.
