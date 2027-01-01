@@ -3,3 +3,4 @@ https://github.com/dani-garcia/bw_web_builds/releases/tag/v2026.11.5
 La recette Dockerfile désigne le dépôt Bitwarden clients au commit 6f96561e1b7b5a04f1911979212d1bca73f4d44d.
 https://github.com/bitwarden/clients/tree/6f96561e1b7b5a04f1911979212d1bca73f4d44d
 Sources sans le sous-dossier bitwarden_license. Les avis JavaScript extraits de la version distribuée figurent dans notices.
+Conditionnement du 01/01/2027 : retrait de configurations de développement et de leurs références dans la copie des sources. Le coffre web distribué reste inchangé.

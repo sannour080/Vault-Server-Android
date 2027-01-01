@@ -931,7 +931,6 @@ export default tseslint.config(
       "jest.preset.js",
 
       // Agent configuration and its tooling, not shipped code.
-      ".claude/",
     ],
   },
 );
