@@ -35,6 +35,14 @@ Commencez sur votre téléphone avec `localhost`, sans VPN et sans exposer votre
   <a href="vault-server-vpn.png"><img src="vault-server-vpn.png" width="31%" alt="Mode Partout avec un VPN privé"></a>
 </p>
 
+### Sécurité renforcée du mode « Ce téléphone » · 1.0.26
+
+Le coffre était déjà accessible uniquement depuis le téléphone en mode local. Depuis la version 1.0.26, un filtre système (`seccomp`) empêche aussi le moteur Vaultwarden d’ouvrir de nouvelles connexions vers Internet ou le réseau local. Si le filtre ne peut pas être installé, le moteur refuse de démarrer.
+
+**Ce téléphone** est sélectionné par défaut à la première installation. Vous pouvez garder votre VPN actif. Quand vous revenez à ce mode, Vault Server ferme les accès Wi-Fi et VPN au coffre, suspend les téléchargements d’icônes et les vérifications sur GitHub. Les logos déjà enregistrés restent disponibles.
+
+### Connexion à Bitwarden
+
 | Mode | Adresse à utiliser dans Bitwarden |
 | --- | --- |
 | **Ce téléphone** | Sur le téléphone qui héberge le coffre, utilisez `https://127.0.0.1:8223` (`localhost`). |
@@ -105,7 +113,7 @@ Le contrôle HTTPS confirme que le serveur répond sur le téléphone. Pour acc�
 
 ## Sécurité et transparence
 
-En mode **Ce téléphone**, le coffre reste sur la boucle locale. Le lanceur filtre les connexions sortantes de Vaultwarden. La récupération des icônes et la vérification manuelle sur GitHub sont suspendues. Le navigateur, le fournisseur de sauvegarde et les autres services Android gardent leurs propres accès réseau.
+[Fonctionnement et tests du mode local strict](sources/1.0.26/verification.md) — Le filtrage concerne le moteur Vaultwarden. Le navigateur, le fournisseur de sauvegarde et les autres services Android gardent leurs propres accès réseau.
 
 **Icônes des sites** — L’option est désactivée par défaut. En mode Maison ou Partout, activez-la dans **Paramètres → Confidentialité** pour autoriser les requêtes HTTPS vers les sites concernés. Ces sites peuvent voir votre adresse IP. Les logos et les noms de domaine sont conservés sur le téléphone. Actualisez le coffre après le téléchargement. Les logos enregistrés restent disponibles hors connexion.
 

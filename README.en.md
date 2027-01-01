@@ -33,6 +33,14 @@ Start with `localhost` on your phone. You do not need a VPN or a public server. 
   <a href="vault-server-vpn.png"><img src="vault-server-vpn.png" width="31%" alt="VPN"></a>
 </p>
 
+### Stronger security for “This phone” in 1.0.26
+
+Local mode already restricted incoming vault access to the phone. Version 1.0.26 adds a system filter (`seccomp`) that prevents the Vaultwarden engine from opening new connections to the internet or the local network. If the filter cannot be installed, the engine refuses to start.
+
+**This phone** is the default on new installations. You can leave your VPN running. Switching back to this mode closes Wi-Fi and VPN access to the vault and pauses icon downloads and GitHub checks. Cached icons remain available.
+
+### Connecting to Bitwarden
+
 | Mode | Bitwarden connection |
 | --- | --- |
 | This phone | Use `https://127.0.0.1:8223` on the host phone only. On a computer this address refers to the computer itself. |
@@ -89,7 +97,7 @@ The HTTPS check confirms local availability. Other devices need network access a
 
 ## Security and transparency
 
-In **Ce téléphone**, the vault listens on loopback. The launcher restricts outbound connections from Vaultwarden. Icon downloads and manual GitHub checks are suspended. Browsers, backup providers and other Android services retain their own network access.
+[Local mode tests and limitations (French)](sources/1.0.26/verification.md) — The network filter applies to the Vaultwarden engine. Browsers, backup providers and other Android services retain their own network access.
 
 **Website icons** are off by default. In Home or Anywhere mode, enable them in **Settings → Privacy** to allow HTTPS requests to the sites. Those sites can see your IP address. Icons and domain names are cached on the phone. Refresh the vault after download. Cached icons remain available offline.
 
