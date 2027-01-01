@@ -9,6 +9,12 @@
   Android 14+ · ARM64 · Préversion · <a href="https://github.com/sannour080/Vault-Server-Android/releases/tag/v1.0.25">Notes de version</a> · <a href="https://github.com/sannour080/Vault-Server-Android/releases/download/v1.0.25/VaultServer-1.0.25.apk.sha256">SHA-256</a>
 </p>
 
+> **ℹ️ Recommandations et conditions d’utilisation**
+>
+> Cette version est mise à disposition à des fins de test et d’évaluation. Nous vous recommandons d’utiliser un compte fictif et des données non sensibles afin de découvrir l’application, d’évaluer son fonctionnement et de vous assurer qu’elle répond à vos attentes en matière de sécurité et de fiabilité.
+>
+> Certaines fonctionnalités de cette version de test sont soumises à des restrictions dans le cadre d’une utilisation prolongée.
+
 <p align="center">
   <a href="https://youtu.be/YV5mQOLelhI"><img src="https://i.ytimg.com/vi/YV5mQOLelhI/maxresdefault.jpg" width="600" alt="Voir la démonstration de Vaultwarden sur Android avec Vault Server"></a><br>
   <a href="https://youtu.be/YV5mQOLelhI"><strong>▶ Voir le tutoriel sur YouTube · Watch the demo</strong></a> · 2 min 03 · Français
