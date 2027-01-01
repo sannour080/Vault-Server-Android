@@ -119,7 +119,7 @@ These checks cannot rule out every risk.
 
 > **Upgrading from GitHub 1.0.25** — Back up your vault on another device and keep your passphrase separately. Install the APK over the existing app. Do not uninstall or clear app data. If Android refuses the update, keep your current installation.
 >
-> **Test release** — Use a dummy account and sample data. Local access stays free. Home and Anywhere access is subject to restrictions.
+> **Test release** — Use a dummy account and sample data.
 
 1. Open the verified APK on the phone to install it.
 2. Select **Ce téléphone**, verify the certificate and install it using the wizard.

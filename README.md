@@ -135,7 +135,7 @@ Ces vérifications ne garantissent pas l’absence de risques.
 
 > **Mise à jour depuis la 1.0.25 GitHub** — Sauvegardez le coffre sur un autre appareil, conservez la phrase secrète séparément, puis installez l’APK par-dessus la version existante. Ne désinstallez rien et n’effacez pas les données. Si Android refuse la mise à jour, gardez la version installée.
 >
-> **Préversion** — Utilisez un compte fictif et des données de test. L’accès local reste gratuit. Des restrictions s’appliquent aux modes Maison et Partout.
+> **Préversion** — Utilisez un compte fictif et des données de test.
 
 1. Après vérification, ouvrez l’APK sur votre téléphone pour l’installer.
 2. Choisissez **Ce téléphone**, vérifiez le certificat et installez-le avec l’assistant.
