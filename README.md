@@ -1,10 +1,16 @@
-# Vault Server pour Android
+# Vault Server — Héberger Vaultwarden sur Android avec Bitwarden
 
-![Vault Server](vault-server-banner.png)
+![Vault Server pour Android](vault-server-banner.png)
 
-**Hébergez votre coffre sur votre téléphone Android.** Vault Server configure et lance Vaultwarden sur votre téléphone. Vous utilisez ensuite Bitwarden pour consulter et synchroniser vos mots de passe, sans VPS, NAS ni ordinateur dédié.
+**Votre téléphone Android héberge votre coffre-fort de mots de passe.** Vault Server configure et lance le serveur Vaultwarden. Utilisez ensuite le gestionnaire de mots de passe Bitwarden pour consulter et synchroniser votre coffre en local, en Wi-Fi ou à distance via votre VPN.
+
+**Self-host Vaultwarden on Android.** Vault Server turns your Android phone into a password vault server compatible with Bitwarden clients. Access your vault on the same phone, over Wi-Fi or through your VPN. No VPS, NAS or dedicated computer required.
 
 [Participer au test](#participer-au-test) · [Sauvegardes](#sauvegardes-du-coffre) · [Verrouillage](#verrouillage-de-vault-server) · [Fonctionnement](#principes-de-fonctionnement) · [Architecture](#architecture-technique) · [Sources et licences](#sources-et-licences) · [Remerciements](#remerciements)
+
+## Comment utiliser Bitwarden sans NAS ni VPS ?
+
+Le téléphone joue le rôle de serveur. Pour connecter Bitwarden, choisissez le mode d’accès dans Vault Server, puis copiez l’adresse HTTPS affichée dans les paramètres du serveur auto-hébergé de Bitwarden.
 
 ## Trois modes d’accès
 
